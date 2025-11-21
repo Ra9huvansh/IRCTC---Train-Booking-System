@@ -20,8 +20,8 @@ public class UserBookingService {
 
     private List<User> userList;
 
-    private final ObjectMapper objectMapper = new ObjectMapper();
-    private static final String USERS_PATH = "../localDB/users.json";
+    private final ObjectMapper objectMapper = new ObjectMapper(); // library to be used => jackson
+    private static final String USERS_PATH = "app/src/main/java/ticket/booking/localDB/users.json";
 
     public UserBookingService(User user1) throws IOException {
         this.user = user1;
